@@ -420,7 +420,6 @@ export const INITIAL_RFQ_INQUIRIES: RfqInquiry[] = [
 ];
 
 export const LEADERSHIP_TEAM: TeamMember[] = [
-  // 1. Photo Frame [WITH PHOTO]
   {
     id: 'ishaq-ibrahim-jaafar',
     name: 'M.D. Ishaq Ibrahim Jaafar',
@@ -431,17 +430,6 @@ export const LEADERSHIP_TEAM: TeamMember[] = [
     initials: 'IIJ',
     bio: 'Visionary founder and managing director of Fuldej Integrated Service Ltd, directing mining concession operations, deep industrial borehole programs, solar energy micro-grids, and corporate partnerships across Nigeria.'
   },
-  // 2. Blank Frame [NO PHOTO - BLANK FRAME]
-  {
-    id: 'eng-musa-zulyadain',
-    name: 'Eng. Musa Zulyadain',
-    role: 'Civil Engineer',
-    discipline: 'Structural & Infrastructure Engineering',
-    hasPhoto: false,
-    initials: 'MZ',
-    bio: 'Senior civil engineer specialist in heavy structural foundations, elevated water reservoirs, machine plinths, reinforced drainage infrastructure, and COREN-standard civil documentation.'
-  },
-  // 3. Photo Frame [WITH PHOTO]
   {
     id: 'fahad-isyaku-umar',
     name: 'Fahad Isyaku Umar',
@@ -453,17 +441,16 @@ export const LEADERSHIP_TEAM: TeamMember[] = [
     initials: 'FIU',
     bio: 'Co-Founder and Strategic Partner at Fuldej Integrated Service Ltd, spearheading Strategic Innovation Initiatives including the MGDI Initiative, SmartGrowth AI, and SmartGreen. Brings extensive leadership in digital technology solutions, AI-powered financial inclusion models, ethical finance frameworks, and cross-sector commercial partnerships across West Africa.'
   },
-  // 4. Blank Frame [NO PHOTO - BLANK FRAME]
   {
-    id: 'eng-usman-tanko',
-    name: 'Eng. Usman Tanko',
+    id: 'iliyasu-mamuda',
+    name: 'Iliyasu Mamuda',
     role: 'Mechanical Engineer',
-    discipline: 'Drilling Mechanics & Hydraulic Systems',
-    hasPhoto: false,
-    initials: 'UT',
-    bio: 'Oversees rotary deep borehole drilling rigs (up to 250m+), heavy down-the-hole (DTH) air percussion hammers, high-head industrial pumps, and mineral extraction mechanical plants.'
+    discipline: 'Industrial Machinery, Drilling & Hydraulic Systems',
+    hasPhoto: true,
+    image: 'assets/aistudio/Iliyasu_Mamuda_75b14b3d.jpg',
+    initials: 'IM',
+    bio: 'Oversees industrial factory machinery installation, rotary deep borehole drilling rigs (up to 250m+), heavy down-the-hole (DTH) air percussion hammers, high-head industrial pumps, and mechanical plant maintenance.'
   },
-  // 5. Photo Frame [WITH PHOTO]
   {
     id: 'eng-arc-nura-sambo',
     name: 'Eng. (Arc) Nura Sambo',
@@ -474,17 +461,6 @@ export const LEADERSHIP_TEAM: TeamMember[] = [
     initials: 'NS',
     bio: 'Directs sustainable facility design, commercial industrial layouts, eco-friendly municipal architecture, and 3D spatial engineering.'
   },
-  // 6. Blank Frame [NO PHOTO - BLANK FRAME]
-  {
-    id: 'pharmacy-adamu-lawan-wakili',
-    name: 'Pharmacy Adamu Lawan Wakili',
-    role: 'Pharmaceutical & Environmental Tech',
-    discipline: 'Water Quality Chemistry & Environmental Safety',
-    hasPhoto: false,
-    initials: 'ALW',
-    bio: 'Oversees certified laboratory physicochemical and microbiological water testing, mineral assay safety, and statutory environmental compliance.'
-  },
-  // 7. Photo Frame [WITH PHOTO]
   {
     id: 'dba-danjuma-idiris',
     name: 'DBA Danjuma Idiris',
@@ -495,17 +471,6 @@ export const LEADERSHIP_TEAM: TeamMember[] = [
     initials: 'DI',
     bio: 'Directs cloud infrastructure, custom database management systems, cyber security protocols, and SCADA IoT telemetry for remote solar and water flow monitoring.'
   },
-  // 8. Blank Frame [NO PHOTO - BLANK FRAME]
-  {
-    id: 'qt-surajo-yunusa',
-    name: 'Q&T Surajo Yunusa',
-    role: 'Quantity & Surveyor',
-    discipline: 'Cost Engineering & Land Surveying',
-    hasPhoto: false,
-    initials: 'SY',
-    bio: 'Conducts topographical surveys, cadastral concession boundary mapping, bills of quantities (BOQ), and cost audits for commercial contracts.'
-  },
-  // 9. Photo Frame [WITH PHOTO]
   {
     id: 'eng-ashiru-abdul',
     name: 'Eng. Ashiru Abdul',

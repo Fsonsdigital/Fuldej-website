@@ -366,18 +366,19 @@ Official Portal: https://fuldej.com.ng
 
   const isDark = theme === 'dark';
 
-  // Filter team members based on department
+  // Filter team members (only verified profiles with photos) based on department
   const filteredTeam = LEADERSHIP_TEAM.filter(member => {
+    if (!member.hasPhoto || !member.image) return false;
     const id = member.id || '';
     if (teamDepartmentFilter === 'all') return true;
     if (teamDepartmentFilter === 'executive') {
       return id === 'ishaq-ibrahim-jaafar' || id === 'fahad-isyaku-umar';
     }
     if (teamDepartmentFilter === 'engineering') {
-      return ['eng-musa-zulyadain', 'eng-usman-tanko', 'qt-surajo-yunusa', 'eng-ashiru-abdul'].includes(id);
+      return ['iliyasu-mamuda', 'eng-ashiru-abdul'].includes(id);
     }
     if (teamDepartmentFilter === 'tech_env') {
-      return ['dba-danjuma-idiris', 'pharmacy-adamu-lawan-wakili', 'eng-arc-nura-sambo'].includes(id);
+      return ['dba-danjuma-idiris', 'eng-arc-nura-sambo'].includes(id);
     }
     return true;
   });
@@ -1454,7 +1455,7 @@ Official Portal: https://fuldej.com.ng
                     Leadership Directorate & Multidisciplinary Engineering Team
                   </h2>
                   <p className={`text-xs sm:text-sm mt-1 ${isDark ? 'text-slate-300' : 'text-[#5A6B82]'}`}>
-                    All 10 professional leaders as certified in the official Fuldej Integrated Service Ltd corporate profile.
+                    Certified professional leaders in the official Fuldej Integrated Service Ltd corporate profile.
                   </p>
                 </div>
 
@@ -1488,7 +1489,7 @@ Official Portal: https://fuldej.com.ng
                         : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
-                    Civil, Mechanical & Automation
+                    Mechanical & Mechatronics
                   </button>
                   <button
                     onClick={() => setTeamDepartmentFilter('tech_env')}
@@ -1498,12 +1499,12 @@ Official Portal: https://fuldej.com.ng
                         : 'text-slate-500 hover:text-slate-900 dark:hover:text-white'
                     }`}
                   >
-                    Software & Environmental
+                    IT & Architecture
                   </button>
                 </div>
               </div>
 
-              {/* Team Cards Grid - Arranged with Picture Between One Another and Blank Frames */}
+              {/* Team Cards Grid */}
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {filteredTeam.map((member) => (
                   <div
@@ -1514,35 +1515,14 @@ Official Portal: https://fuldej.com.ng
                   >
                     <div className="space-y-4">
                       <div className="flex items-start gap-4">
-                        {/* Member Frame: Verified Photo or Blank Frame (Arranged between one another) */}
-                        {member.hasPhoto && member.image ? (
-                          <div className="w-24 h-28 sm:w-28 sm:h-32 rounded-xl overflow-hidden border border-[#C59B27]/40 dark:border-slate-700 bg-slate-900 shadow-sm shrink-0">
-                            <img
-                              src={member.image}
-                              alt={member.name}
-                              className="w-full h-full object-cover object-top"
-                              loading="lazy"
-                            />
-                          </div>
-                        ) : (
-                          <div className="w-24 h-28 sm:w-28 sm:h-32 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-100/80 dark:bg-slate-800/60 shadow-inner shrink-0 flex flex-col items-center justify-center p-2 text-center relative group">
-                            {/* Subtle technical corner markings */}
-                            <div className="absolute top-1.5 left-1.5 w-1.5 h-1.5 border-t border-l border-slate-400 dark:border-slate-600" />
-                            <div className="absolute top-1.5 right-1.5 w-1.5 h-1.5 border-t border-r border-slate-400 dark:border-slate-600" />
-                            <div className="absolute bottom-1.5 left-1.5 w-1.5 h-1.5 border-b border-l border-slate-400 dark:border-slate-600" />
-                            <div className="absolute bottom-1.5 right-1.5 w-1.5 h-1.5 border-b border-r border-slate-400 dark:border-slate-600" />
-                            
-                            <div className="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 flex items-center justify-center text-slate-500 dark:text-slate-300 font-mono font-bold text-xs tracking-wider border border-slate-300/80 dark:border-slate-600 mb-1">
-                              {member.initials || 'FDJ'}
-                            </div>
-                            <span className="text-[9px] font-mono font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                              Blank Frame
-                            </span>
-                            <span className="text-[8px] font-mono text-slate-400 dark:text-slate-500 leading-tight mt-0.5">
-                              Certified Roster
-                            </span>
-                          </div>
-                        )}
+                        <div className="w-24 h-28 sm:w-28 sm:h-32 rounded-xl overflow-hidden border border-[#C59B27]/40 dark:border-slate-700 bg-slate-900 shadow-sm shrink-0">
+                          <img
+                            src={member.image}
+                            alt={member.name}
+                            className="w-full h-full object-cover object-top"
+                            loading="lazy"
+                          />
+                        </div>
 
                         {/* Member Header & Discipline */}
                         <div className="space-y-1">

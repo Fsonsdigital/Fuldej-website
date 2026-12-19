@@ -1,6 +1,7 @@
 node_modules/
 build/
-dist/
+# Pre-built dist/ is tracked for zero-dependency cPanel Git deployment
+# dist/
 coverage/
 .DS_Store
 *.log

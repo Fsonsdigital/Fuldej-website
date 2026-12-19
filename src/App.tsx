@@ -989,7 +989,7 @@ Official Portal: https://fuldej.com.ng
                     {
                       num: '04',
                       title: 'Digital Skills & Financial Literacy',
-                      desc: 'Empowering merchants, young apprentices, and market cooperatives through digital accounting skills and mobile commerce adoption via MGDI.'
+                      desc: 'Providing digital literacy and financial literacy initiatives that empower entrepreneurs, women, youth, and MSEs across Nigeria, Africa, and globally through MGDI.'
                     },
                     {
                       num: '05',
@@ -1188,7 +1188,7 @@ Official Portal: https://fuldej.com.ng
                           MGDI Initiative
                         </h3>
                         <p className={`text-xs leading-relaxed mt-2 ${isDark ? 'text-slate-300' : 'text-[#5A6B82]'}`}>
-                          Merchant Growth & Digital Inclusion Initiative. Providing affordable digital literacy, POS merchant adoption, and entrepreneurship bootcamps.
+                          Providing digital literacy and financial literacy initiatives that empower entrepreneurs, women, youth, and MSEs across Nigeria, Africa, and globally.
                         </p>
                       </div>
                       <button
@@ -1829,8 +1829,8 @@ Official Portal: https://fuldej.com.ng
                 {
                   id: 'inclusion',
                   title: '4. Digital Skills & Inclusion Programmes',
-                  desc: 'Designing community-rooted empowerment curricula, youth digital bootcamps, and ethical financial education with the MGDI Initiative.',
-                  features: ['Youth vocational ICT workshops', 'Merchant digital accounting', 'Financial literacy clinics', 'Grassroots tech lab activations']
+                  desc: 'Delivering digital literacy and financial literacy initiatives that empower entrepreneurs, women, youth, and MSEs across Nigeria, Africa, and globally through the MGDI Initiative.',
+                  features: ['Digital literacy & ICT capacity workshops', 'Financial literacy & bookkeeping skills', 'Women & youth entrepreneurship programs', 'MSE empowerment across Nigeria, Africa & globally']
                 },
                 {
                   id: 'innovation',
@@ -2106,13 +2106,13 @@ Official Portal: https://fuldej.com.ng
                       MGDI Initiative
                     </h3>
                     <p className={`text-xs leading-relaxed mt-2 ${isDark ? 'text-slate-300' : 'text-[#5A6B82]'}`}>
-                      Merchant Growth & Digital Inclusion Initiative. Providing affordable digital literacy, POS merchant onboarding, and youth entrepreneurship clinics across trade hubs.
+                      MGDI provides digital literacy and financial literacy initiatives by helping entrepreneurs, women, youth, and micro and small enterprises (MSEs) in Nigeria, across Africa, and globally.
                     </p>
                     <div className={`mt-4 p-3 rounded-lg border text-[11px] space-y-1.5 ${
                       isDark ? 'bg-[#0E1A2C] border-slate-700 text-slate-300' : 'bg-slate-50 border-slate-100 text-[#263445]'
                     }`}>
-                      <div><strong>Target Beneficiaries:</strong> Grassroots market vendors, youth apprentices, women cooperatives.</div>
-                      <div><strong>Current Stage:</strong> Active weekly clinics and community hub workshops in Kano State.</div>
+                      <div><strong>Target Beneficiaries:</strong> Entrepreneurs, women, youth, and MSEs in Nigeria, across Africa, and globally.</div>
+                      <div><strong>Focus Areas:</strong> Practical digital literacy workshops, financial literacy education, and sustainable business growth mentoring.</div>
                     </div>
                   </div>
                   <button
@@ -2161,7 +2161,7 @@ Official Portal: https://fuldej.com.ng
                 { title: 'Technology Providers', desc: 'Deploying robust cloud infrastructures, licensed software, and IoT telemetry.' },
                 { title: 'Development Agencies', desc: 'Co-implementing youth digital capacity building and clean water schemes.' },
                 { title: 'Financial Institutions', desc: 'Collaborating on ethical credit readiness frameworks and non-interest finance.' },
-                { title: 'Market Associations', desc: 'Engaging grassroots merchant leadership for localized digital onboarding.' }
+                { title: 'Enterprise & Community Networks', desc: 'Partnering to expand digital and financial literacy for entrepreneurs, women, youth, and MSEs.' }
               ].map((trk, i) => (
                 <div
                   key={i}

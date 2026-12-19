@@ -1,6 +1,6 @@
 ---
 deployment:
   tasks:
-    - export DEPLOYPATH=/home/$USER/public_html/
-    - /bin/cp -R dist/* $DEPLOYPATH
-    - /bin/cp dist/.htaccess $DEPLOYPATH
+    - export DEPLOYPATH="${HOME}/public_html/"
+    - /bin/cp -Rf dist/* "$DEPLOYPATH"
+    - /bin/cp -f dist/.htaccess "$DEPLOYPATH"

@@ -40,22 +40,22 @@ export const STRATEGIC_PARTNERS: StrategicPartner[] = [
     id: 'mgdi',
     name: 'MGDI Initiative',
     shortName: 'MGDI',
-    category: 'Community Technology & Digital Empowerment',
-    tagline: 'Affordable Access to Technology, Digital Skills & Innovation Opportunities',
-    description: 'A community-based initiative providing affordable access to technology, digital skills, innovation opportunities, entrepreneurship support, and knowledge resources that empower citizens and contribute to sustainable economic growth across Northern Nigeria.',
+    category: 'Digital & Financial Literacy Empowerment',
+    tagline: 'Digital & Financial Literacy for Entrepreneurs, Women, Youth & MSEs Worldwide',
+    description: 'An impact-driven initiative providing digital literacy and financial literacy initiatives by helping entrepreneurs, women, youth, and micro and small enterprises (MSEs) across Nigeria, the whole of Africa, and globally to thrive in the modern economy.',
     logoUrl: 'assets/aistudio/MGDI_Logo_updated_66e1dc7b.png',
     leaderName: 'Fahad Isyaku Umar',
     leaderTitle: 'Strategic Partner & Initiative Lead',
     focusAreas: [
-      'Community Digital Tech Hubs & Workspaces',
-      'Youth Digital Literacy & Coding Bootcamps',
-      'Grassroots Entrepreneurship Incubation',
-      'Subsidized ICT Infrastructure & Hardware'
+      'Digital Literacy & Essential Technology Skills',
+      'Financial Literacy, Budgeting & Bookkeeping Education',
+      'Women & Youth Entrepreneurship Empowerment',
+      'MSE Capacity Building Across Nigeria, Africa & Globally'
     ],
     impactMetrics: [
-      { label: 'Youths & Students Empowered', value: '3,000+' },
-      { label: 'Community ICT Labs', value: '4 Centers' },
-      { label: 'Innovation Bootcamps', value: '18 Cohorts' }
+      { label: 'Target Communities', value: 'Nigeria, Africa & Global' },
+      { label: 'Priority Groups', value: 'Women, Youth & MSEs' },
+      { label: 'Core Programs', value: 'Digital & Financial Literacy' }
     ],
     highlightBadge: 'Flagship Community Partner'
   },
@@ -183,13 +183,13 @@ export const SERVICE_DIVISIONS: ServiceDivision[] = [
     title: 'Digital Business consultancy',
     shortTitle: 'Digital Business Consultancy',
     tagline: 'Strategic Feasibility Studies, Financial Inclusion & Corporate Advisory',
-    description: 'Guiding corporate growth, capital mobilization, and operational excellence. We provide bankable feasibility studies, project management audits, ethical finance education, and digital entrepreneurship acceleration programs through the MGDI Initiative and SmartGrowth AI.',
+    description: 'Guiding corporate growth, capital mobilization, and operational excellence. We provide bankable feasibility studies, project management audits, ethical finance education, and digital and financial literacy initiatives supporting entrepreneurs, women, youth, and MSEs through the MGDI Initiative and SmartGrowth AI.',
     capabilities: [
       'Corporate Strategy, Business Development & Feasibility Studies',
       'Ethical Finance Innovation, SME Advisory & Financial Literacy',
       'Environmental & Social Impact Assessments (ESIA / EIA Statutory Permits)',
       'Mining Cadastre Office (MCO) Concession Title Regularization',
-      'Digital Skills & Entrepreneurship Incubation (MGDI Initiative)'
+      'Digital & Financial Literacy for Entrepreneurs, Women, Youth & MSEs (MGDI Initiative)'
     ],
     deliverables: [
       'Bankable feasibility documents & investor-ready pitch materials',
@@ -302,16 +302,16 @@ export const CORPORATE_PROJECTS: CorporateProject[] = [
   },
   {
     id: 'proj-6',
-    title: 'Community Digital Innovation & Renewable Hub (MGDI Initiative)',
+    title: 'Digital & Financial Literacy Program (MGDI Initiative)',
     division: 'consultancy',
-    client: 'MGDI Initiative & Local Stakeholders',
-    location: 'Kano State Educational Zone',
+    client: 'MGDI Initiative & Ecosystem Partners',
+    location: 'Nigeria, Pan-African & Global',
     year: '2026',
-    summary: 'Comprehensive program delivery combining 30kWp solar power with modern computer workstations and entrepreneurship curricula empowering local youths.',
+    summary: 'Comprehensive digital literacy and financial literacy initiative helping entrepreneurs, women, youth, and MSEs across Nigeria, Africa, and globally build sustainable businesses.',
     keyMetrics: [
-      { label: 'Beneficiaries', value: '3,000+ Students' },
-      { label: 'Solar Power', value: '30 kWp Off-Grid' },
-      { label: 'Tech Academy', value: 'Fully Equipped' }
+      { label: 'Reach', value: 'Nigeria, Africa & Global' },
+      { label: 'Beneficiaries', value: 'Women, Youth & MSEs' },
+      { label: 'Pillars', value: 'Digital & Financial Literacy' }
     ],
     imageSrc: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1200&q=80'
   }

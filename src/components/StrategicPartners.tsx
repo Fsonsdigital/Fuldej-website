@@ -373,7 +373,7 @@ export const StrategicPartners: React.FC<StrategicPartnersProps> = ({
               </div>
 
               <p className="text-sm text-slate-300 leading-relaxed">
-                Co-Founder and Strategic Partner at <strong className="text-white">Fuldej Integrated Service Ltd</strong>, leading the cross-sector convergence of commercial engineering, sustainable renewable energy, and digital transformation. Spearheads pioneering pan-African initiatives including the <span className="text-cyan-300 font-medium">MGDI Initiative</span> (community digital tech hubs & youth empowerment), <span className="text-cyan-300 font-medium">SmartGrowth AI</span> (AI-driven financial inclusion & ethical enterprise acceleration), and clean solar infrastructure with <span className="text-emerald-300 font-medium">SmartGreen</span>.
+                Co-Founder and Strategic Partner at <strong className="text-white">Fuldej Integrated Service Ltd</strong>, leading the cross-sector convergence of commercial engineering, sustainable renewable energy, and digital transformation. Spearheads pioneering pan-African initiatives including the <span className="text-cyan-300 font-medium">MGDI Initiative</span> (digital literacy & financial literacy initiatives helping entrepreneurs, women, youth, and MSEs across Nigeria, Africa, and globally), <span className="text-cyan-300 font-medium">SmartGrowth AI</span> (AI-driven financial inclusion & ethical enterprise acceleration), and clean solar infrastructure with <span className="text-emerald-300 font-medium">SmartGreen</span>.
               </p>
 
               {/* Badges of Key Focus */}

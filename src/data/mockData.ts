@@ -20,7 +20,7 @@ export const FULDEJ_CORPORATE_INFO = {
   phone2: '+234 903 098 6923',
   bankers: 'JAIZ BANK — 0017691758 (Fuldej Integrated Service L T D)',
   legalAdvisor: 'Muhammad Auwal Sani, Esq.',
-  pdfProfileUrl: 'assets/aistudio/COMPANY_PROFILE__FULDEJ_INTEGRATED.docx__2__d4101806.pdf',
+  pdfProfileUrl: 'assets/aistudio/Fuldej_Company_Profile_0cb64df6.pdf',
   cacCertificateUrl: 'assets/aistudio/CERTIFICATE_-__FULDEJ_INTEGRATED_SERVICE_LTD___1___1___2__e5318264.pdf',
   cacCertificateFilename: 'CERTIFICATE_OF_INCORPORATION__FULDEJ_INTEGRATED_SERVICE_LTD.pdf',
   fuldejLogoUrl: 'assets/aistudio/fuldej_company_logo.jpg',

@@ -1316,10 +1316,10 @@ Official Portal: https://fuldej.com.ng
                     Contact Our Office
                   </button>
                   <a
-                    href="assets/docs/COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                    href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                    download="Fuldej_Company_Profile.pdf"
                     className="px-6 py-3 rounded-lg border border-white/20 hover:bg-white/10 text-white font-bold text-xs uppercase tracking-wider transition-colors flex items-center gap-1.5"
                   >
                     <Download className="w-3.5 h-3.5" />
@@ -1427,10 +1427,10 @@ Official Portal: https://fuldej.com.ng
                   </a>
 
                   <a
-                    href="assets/docs/COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                    href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                    download="Fuldej_Company_Profile.pdf"
                     className={`w-full py-2.5 px-3 rounded-lg text-xs font-bold flex items-center justify-center gap-1.5 transition-colors ${
                       isDark
                         ? 'bg-cyan-600 hover:bg-cyan-500 text-white'
@@ -3135,10 +3135,10 @@ Official Portal: https://fuldej.com.ng
                 </a>
 
                 <a
-                  href="assets/docs/COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                  href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                  download="Fuldej_Company_Profile.pdf"
                   className="px-4 py-2 rounded-lg bg-[#168A78] text-white text-xs font-bold hover:bg-[#127163] transition-colors flex items-center gap-1.5 shadow"
                 >
                   <Download className="w-3.5 h-3.5" />

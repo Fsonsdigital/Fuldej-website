@@ -88,7 +88,7 @@ export const Footer: React.FC = () => {
                   href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                  download="Fuldej_Company_Profile.pdf"
                   className="text-cyan-400 hover:text-cyan-300 flex items-center gap-1.5 font-semibold text-xs"
                 >
                   <Download className="w-3.5 h-3.5" />

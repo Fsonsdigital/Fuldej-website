@@ -90,7 +90,7 @@ export const StrategicPartners: React.FC<StrategicPartnersProps> = ({
               href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+              download="Fuldej_Company_Profile.pdf"
               className="hidden sm:flex items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 hover:bg-slate-800 border border-white/10 hover:border-cyan-400 text-xs font-semibold text-cyan-300 transition-colors shadow-md"
             >
               <Download className="w-3.5 h-3.5" />
@@ -406,7 +406,7 @@ export const StrategicPartners: React.FC<StrategicPartnersProps> = ({
                   href={FULDEJ_CORPORATE_INFO.pdfProfileUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  download="COMPANY_PROFILE__FULDEJ_INTEGRATED.pdf"
+                  download="Fuldej_Company_Profile.pdf"
                   className="px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-white/10 hover:border-white/20 text-slate-200 text-xs font-semibold flex items-center gap-2 transition-colors"
                 >
                   <Download className="w-3.5 h-3.5 text-cyan-400" />
